@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Researcher, Allfacto Lab, Hanyang University
+subtitle: Biomedical Researcher, Neuroscience and AI
 
 profile:
   align: right
@@ -23,6 +23,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an interdisciplinary researcher with a background in biomedical engineering, computational neuroscience, and machine learning. My research interests center on human and machine perception, particularly multisensory integration, sensory representations, and inference under uncertainty. I aim to advance neuroscience and artificial intelligence through a reciprocal approach in which biological understanding informs computational models and vice versa.
+Hello, curious minds.
 
-I am currently a researcher at Hanyang University's Allfacto Lab, where I am developing an AI system for a robotic platform designed to detect objects using vision and olfaction. I completed an MSc in Artificial Intelligence and Medical Imaging at University College London and a BSc in Biomedical Engineering at Hanyang University. See my [CV](/cv/) for details.
+I am a biomedical engineer fascinated by how we perceive and make sense of the world around us. Along the way, I have explored neuroimaging, neuroscience, machine learning, and now, a bit of robotics. I am currently based at Hanyang University in South Korea, having completed my master's degree at University College London (UCL).
+
+What fascinates me is how the brain—a remarkably complex biological system—continuously makes inferences about its surroundings while consuming relatively little energy. In other words, our brain is an incredibly efficient computing machine!
+
+If we can understand the computational principles behind it, why not implement them in software? This question has led me to focus my research interests on two interconnected areas: multimodal intelligence and computational biology.
+
+Doesn't that sound fascinating? Feel free to explore this website, and I hope you enjoy your visit!
+
+You can reach me at: hojung.cho [at] hotmail [dot] com
