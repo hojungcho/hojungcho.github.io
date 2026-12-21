@@ -4,6 +4,6 @@
 # email: shown in the homepage greeting instead, where protect_email can hide it from scrapers
 github_username: hojungcho # your GitHub user name
 linkedin_username: ho-jung-cho # your LinkedIn user name
-rss_icon: true # comment this line to hide the RSS icon
+# rss_icon: true # uncomment this line to show the RSS icon
 # scholar_userid: # your Google Scholar ID
 # cv_pdf: # path to your CV PDF file
