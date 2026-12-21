@@ -9,6 +9,8 @@ cv:
   social_networks:
     - network: GitHub
       username: hojungcho
+    - network: LinkedIn
+      username: ho-jung-cho
 
   sections:
     Education:
