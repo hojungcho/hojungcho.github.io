@@ -33,4 +33,4 @@ If we can understand the computational principles behind it, why not implement t
 
 Doesn't that sound fascinating? Feel free to explore this website, and I hope you enjoy your visit!
 
-You can reach me at: hojung.cho [at] hotmail [dot] com
+You can reach me at: {% al_email_protect_link 'hojung.cho@hotmail.com' %}
