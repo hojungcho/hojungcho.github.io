@@ -23,14 +23,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello, curious minds.
+I am a biomedical engineer fascinated by how we perceive and make sense of the world around us. Along the way, I have explored neuroimaging, neuroscience, machine learning, and now, a bit of robotics. I am currently based at Hanyang University in South Korea, having completed my master’s degree at University College London (UCL).
 
-I am a biomedical engineer fascinated by how we perceive and make sense of the world around us. Along the way, I have explored neuroimaging, neuroscience, machine learning, and now, a bit of robotics. I am currently based at Hanyang University in South Korea, having completed my master's degree at University College London (UCL).
-
-What fascinates me is how the brain—a remarkably complex biological system—continuously makes inferences about its surroundings while consuming relatively little energy. In other words, our brain is an incredibly efficient computing machine!
+What I find particularly remarkable is how the brain continuously makes inferences about its surroundings while consuming relatively little energy. In other words, our brain is an incredibly efficient computing machine!
 
 If we can understand the computational principles behind it, why not implement them in software? This question has led me to focus my research interests on two interconnected areas: multimodal intelligence and computational biology.
 
-Doesn't that sound fascinating? Feel free to explore this website, and I hope you enjoy your visit!
+Feel free to explore my little corner of the internet, and I hope you enjoy your visit!
 
 You can reach me at: {% al_email_protect_link 'hojung.cho@hotmail.com' %}
